@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.StudioEditor" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
